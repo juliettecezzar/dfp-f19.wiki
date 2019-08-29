@@ -2,7 +2,7 @@ For Tuesday, September 3:
 
 1. Read [Designer as Author](https://2x4.org/ideas/1996/designer-as-author/) by Michael Rock
 
-2. Read the first chapter of Michael Bhaskar’s [The Content Machine: The Problem of Publishing](http://www.anthempress.com/index.php/content-machine-pb) [chapter PDF here](https://www.dropbox.com/s/478iukqana37bv3/Bhaskar-content-machine-intro.pdf?dl=0)
+2. Read the introduction to Michael Bhaskar’s [The Content Machine: The Problem of Publishing](http://www.anthempress.com/index.php/content-machine-pb) You can download the [chapter PDF here].(https://www.dropbox.com/s/478iukqana37bv3/Bhaskar-content-machine-intro.pdf?dl=0)
 
 3. Create a tumblr blog. You may put it behind a password if you’d like. You can create a Wordpress blog if you already have experience with Wordpress.
 
