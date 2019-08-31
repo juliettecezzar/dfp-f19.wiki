@@ -6,14 +6,14 @@ For Tuesday, September 10:
 
 3. Start a new document in InDesign that is 16 pages long, with facing pages. On the first page, say what is the same about them all. Then, lay out the images that show what the differences are, and your analysis of those images. Images should be on the left hand page, analysis on the right hand page. You can key them (number them, for instance) but don’t mix them up like a science fair project board. It’s up to you what you want to focus on, but one possible layout could be:
 
-``first page: overall description about the genre``
-``* pages 2–3: differences in the covers``
-``* pages 4–7: photography choices, rules, style``
-``* pages 8-9: Headline text``
-``* pages 10-11: Body/paragraph text``
-``* pages 12-13: Other text elements``
-``* pages 14-15: Use of color``
-``* page 16: blank, your name and date``
+> first page: overall description about the genre
+> * pages 2–3: differences in the covers
+> * pages 4–7: photography choices, rules, style
+> * pages 8-9: Headline text
+> * pages 10-11: Body/paragraph text
+> * pages 12-13: Other text elements
+> * pages 14-15: Use of color
+> * page 16: blank, your name and date
 
 4. Get used to the tool. Find out how to do what you don’t know. How can you work faster with key commands? Will renaming your files help you find them faster?
 
