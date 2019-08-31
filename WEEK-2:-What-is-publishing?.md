@@ -1,6 +1,6 @@
 For Tuesday, September 10:
 
-1. Find five publications that serve a similar audience, as close to each other as possible – and document them. They can be all print, all print, or all print+ digital, just don’t mix and match (comparing digital-only to print-only for example). You can take pictures using Scanner Pro or take screenshots using a chrome plugin.
+1. Find five publications that serve a similar audience, as close to each other as possible – and document them. They can be all print, all print, or all print+ digital, just don’t mix and match (comparing digital-only to print-only for example). I would recommend taking pictures using [Scanner Pro](https://readdle.com/scannerpro) and take screenshots using a [chrome plugin](https://chrome.google.com/webstore/detail/full-page-screen-capture/fdpohaocaechififmbbbbbknoalclacl?hl=en).
 
 2. Think about what makes them different from each other. What’s the difference between logos? Layout? Space around things? Type choices? Content choices? Color choices? Think about what signals it as being for that particular audience or purpose. 
 
@@ -17,4 +17,4 @@ first page: overall description about the genre
 
 4. Get used to the tool. Find out how to do what you don’t know. How can you work faster with key commands? Will renaming your files help you find them faster?
 
-5. Read What is Graphic and Communication Design? then the introduction and Chapter 1 of Post-Digital Print (PDF link in right column). Post a quote from the reading to your blog and a short response. 
+5. Read [What is Graphic and Communication Design?](https://www.dropbox.com/s/ahm1vdwphhshgg3/aiga-ch1-defining-the-discipline.pdf?dl=0) then the introduction and Chapter 1 of [Post-Digital Print](http://postdigitalprint.org/) (PDF link in right column). Post a quote from the reading to your blog and a short response. 
