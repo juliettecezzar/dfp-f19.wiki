@@ -26,7 +26,7 @@ Another layout could be:
 > * pages 14-15: Comparative conclusions: compare and contrast all five
 > * page 16: blank, your name and date
 
-4. Get used to the tools. Find out how to do what you don’t know. How can you work faster with key commands? Will renaming your files help you find them faster? I would suggest watching these [lynda.com](http://answers.library.newschool.edu/faq/68286)[tutorials](https://www.lynda.com/InDesign-tutorials/InDesign-CC-2017-Essential-Training/466174-2.html) to get your bearings in the software.  
+4. Get used to the tools. Find out how to do what you don’t know. How can you work faster with key commands? Will renaming your files help you find them faster? I would suggest watching these [tutorials](https://www.lynda.com/InDesign-tutorials/InDesign-CC-2017-Essential-Training/466174-2.html) from [lynda.com](http://answers.library.newschool.edu/faq/68286) to get your bearings in the software.  
 
 5. [Export your InDesign file as a PDF](https://www.google.com/search?q=how+do+I+export+an+indesign+document+as+a+pdf&rlz=1C5CHFA_enUS808US808&oq=how+do+I+export+an+indesign+document+as+a+pdf&aqs=chrome..69i57j0l2.9984j0j0&sourceid=chrome&ie=UTF-8) and post it to your class blog.
 
