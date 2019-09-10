@@ -3,6 +3,12 @@
 * My AIGA definition. Looking at the chart. Where does publishing intersect? Going back to Bhaskar, can we think about design itself as "filtering and amplification"?
 * What then is the intersection of publishing and design? 
 
+On audience engagement vs expansion: Peter Drucker Managing Oneself
+
+On expertise: Malcolm Gladwell, Outliers
+
+
+
 ### A little history
 * [Bard history after 1980](https://docs.google.com/presentation/d/1Sb3CL5Xr2t5IIjP6VfZQ1AEulfUQwvDmgI_iyb2ka-Y/edit#slide=id.g58ea6eac49_1_135)
 
