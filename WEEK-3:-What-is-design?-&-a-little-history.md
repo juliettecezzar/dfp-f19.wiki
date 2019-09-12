@@ -13,6 +13,8 @@ _For Tuesday, September 16_
 * My AIGA definition. Looking at the chart. Where does publishing intersect? Going back to Bhaskar, can we think about design itself as "filtering and amplification"?
 * What then is the intersection of publishing and design? 
 
+On the continuing dream of putting information in your brain: Tim Urban in Wait But Why, [Neuralink and the Brain's Magical Future](https://waitbutwhy.com/2017/04/neuralink.html)
+
 On audience engagement vs expansion: Peter Drucker [Managing Oneself](https://www.goodreads.com/book/show/2477223.Managing_Oneself)
 
 On expertise: Malcolm Gladwell's Blink gets into it. [This review of the book](https://www.wired.com/2005/01/it-pays-to-trust-your-gut/) covers the story.
