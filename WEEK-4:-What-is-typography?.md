@@ -2,7 +2,7 @@
 
 1. 
 
-Finish laying out the Coupland text, using all of the typographic rules we discussed (and that are below). It should be all black and white, no images, no color. Focus on the relationships between the type elements and the edges of the pages. You may remove the page numbers.
+Finish laying out the Coupland text, using all of the typographic rules we discussed (and that are below). It should be all black and white, no images, no color. Focus on the relationships between the type elements and the edges of the pages. You may remove the page numbers. Export and post a PDF to your blog. Print out one spread in black and white (at 100% scale) and bring it to class. I showed you in the first class where you can print: all lab facilities and their hours are posted at [resources.parsons.edu](http://resources.parsons.edu/labs-shops-studios/).
 
 Some notes: 
 * Look through the [Adobe fonts](https://fonts.adobe.com/fonts) catalogue to find some specimens that you want to use. Think about when the font was made and who made it. Be prepared to talk about it. [This article](https://www.wikihow.com/Add-a-New-Font-to-InDesign) explains how to add the fonts.
