@@ -3,10 +3,12 @@
 
 
 12:40–1:45
-* Break
+* InDesign redux
 
+1:45–2:00
+*Break
 
-1:45–2:40
+2:00–2:40
 * What is content? 
 * Herrmann: access denied
 * Bridle: third-order concerns
