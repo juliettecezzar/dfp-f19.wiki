@@ -3,7 +3,7 @@
 
 
 12:40–1:45
-* InDesign redux
+* Looking at printouts, InDesign redux
 
 1:45–2:00
 * Break
