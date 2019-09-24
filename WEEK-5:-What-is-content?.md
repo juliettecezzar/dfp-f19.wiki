@@ -6,7 +6,7 @@
 * InDesign redux
 
 1:45–2:00
-*Break
+* Break
 
 2:00–2:40
 * What is content? 
