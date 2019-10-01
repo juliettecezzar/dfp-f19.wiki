@@ -8,7 +8,7 @@
 
 3. Post links to PDFs of your interior and cover to your blog. 
 
-4. If  you are ready, end your book to print with Blurb.
+4. If  you are ready, send your book to print with Blurb.
 
 5. Read my essay [The Digital Dilemma: Meaning, Environment, Counterculture, and Aesthetic](https://digital-strategies.ma-ad.ch/article/thedigitaldilemma/).
 
