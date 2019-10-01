@@ -1,19 +1,3 @@
-12:10-12:40
-* [NYABF](https://drive.google.com/drive/folders/1ICZwa4zdWpF-sDML-WSaoRv1BsLQdjBF)
-
-
-12:40–1:45
-* Looking at printouts, InDesign redux
-
-1:45–2:00
-* Break
-
-2:00–2:40
-* What is content? 
-* Herrmann: access denied
-* Bridle: third-order concerns
-* Calloway: what does it even mean to be a writer
-
 ## For next week
 
 1. After you are done with your interior, link it to your Blurb book under File > Blurb Book Creator, and then create a cover template. Design a cover for your book.  You may use an image on the cover, but it has to be at high enough resolution that you can’t see the pixels when it is printed. You don’t have to use an image on the cover.
