@@ -24,4 +24,4 @@
 * Read [Torching the Modern-Day Library of Alexandria by James Somers](https://www.theatlantic.com/technology/archive/2017/04/the-tragedy-of-google-books/523320/). 
 * Read [The Amazon Publishing Juggernaut](https://www.theatlantic.com/technology/archive/2019/08/amazons-plan-take-over-world-publishing/595630/).
 
-### Lay out your book in InDesign. Post a spread of your book to your blog and write a paragraph about how your decisions relate to the content. Print three representative spreads from your book and bring them to class.
+### Lay out your book of essays in InDesign. Post a spread of your book to your blog and write a paragraph about how your decisions relate to the content. Print three representative spreads from your book and bring them to class.
