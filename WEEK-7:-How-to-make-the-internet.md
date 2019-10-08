@@ -24,7 +24,9 @@
 * Read [Torching the Modern-Day Library of Alexandria by James Somers](https://www.theatlantic.com/technology/archive/2017/04/the-tragedy-of-google-books/523320/). 
 * Read [The Amazon Publishing Juggernaut](https://www.theatlantic.com/technology/archive/2019/08/amazons-plan-take-over-world-publishing/595630/).
 
-### In your tumblr blog, go to edit appearance, and then "edit theme." Under "edit theme," open up "edit html," and change two things about your blog. Take a screen shot of the result and post it to your blog, with an  explanation of what you changed. Don't worry: if you do save it and your blog is hopelessly screwed up, you can always go back and choose a new theme (or start over with the same theme).
+### Change the look of your tumblr blog using html and css.
+
+In your tumblr blog, go to edit appearance, and then "edit theme." Under "edit theme," open up "edit html," and change two things about your blog. Take a screen shot of the result and post it to your blog, with an  explanation of what you changed. Don't worry: if you do save it and your blog is hopelessly screwed up, you can always go back and choose a new theme (or start over with the same theme). This will take some figuring out, and it's about working within something you don't totally understand, rather than executing within a space that you think you understand. You can use w3schools.com to try to figure out what to look for and what you can change it to.
 
 ### Lay out your essays into a book using InDesign. 
 
