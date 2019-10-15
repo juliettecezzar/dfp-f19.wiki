@@ -4,7 +4,7 @@
 
 * If you are using fonts that came already installed in your computer, stop doing that. Re-read [the class notes from Week 4](https://github.com/juliettecezzar/dfp-f19/wiki/WEEK-4:-What-is-typography%3F) to select and use fonts from the Adobe Fonts catalogue. Choose something that is meaningful beyond being either serif or sans serif. 
 
->_"I brought you a glass of white wine." _
+>"I brought you a glass of white wine."_
 >_"Why?"_
 >_"Because white wine is good with fish."_
 >_"What kind of white wine?"_
