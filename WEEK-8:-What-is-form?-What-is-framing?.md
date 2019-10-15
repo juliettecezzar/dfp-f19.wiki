@@ -4,11 +4,11 @@
 
 * If you are using fonts that came already installed in your computer, stop doing that. Re-read [the class notes from Week 4](https://github.com/juliettecezzar/dfp-f19/wiki/WEEK-4:-What-is-typography%3F) to select and use fonts from the Adobe Fonts catalogue. Choose something that is meaningful beyond being either serif or sans serif. 
 
-_> "I brought you a glass of white wine." _
-_> "Why?"_
-_> "Because white wine is good with fish."_
-_> "What kind of white wine?"_
-_> "Oh I don't know. It's white I guess? To go with the fish?"_
+> _"I brought you a glass of white wine." _
+> _"Why?"_
+> _"Because white wine is good with fish."_
+> _"What kind of white wine?"_
+> _"Oh I don't know. It's white I guess? To go with the fish?"_
 
 * Be more intentional about your format. 8.5 x 11 is great for a flyer, but not great for essays. Look at books of essays in the library, on your shelf, or in a bookstore. What size are they? Why are they larger than novels, but smaller than, say, textbooks? Take photos of three spreads in book of essays or in literary journals that you love and read often. Is text laid out in columns? When is it a single column? How are headings and bylines displayed? What is the line length? Measure the size and the margins. **Post the images and note all of these in your blog.**
 
