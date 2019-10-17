@@ -8,6 +8,8 @@
 
 * Make sure that you have page numbers, a title page, and a contents page. Make sure you are following all the most basic rules (again posted in [week 4](https://github.com/juliettecezzar/dfp-f19/wiki/WEEK-4:-What-is-typography%3F)). Export a PDF and post a link to the PDF on your blog. Bring your indesign file (on your laptop) to class.
 
+* Read [There's No Such Thing as a Free Watch](http://www.jennyodell.com/museumofcapitalism_freewatch.pdf) by Jenny Odell. 
+
 ## IN CLASS
 
 12:10-12:20 
