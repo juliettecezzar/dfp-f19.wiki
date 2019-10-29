@@ -9,11 +9,14 @@
 1:00–1:15 
 * break
 
-1:15–1:45
+1:15–1:35
 * Discussion: what is an idea?
 
-1:45–2:40
+1:35–2:00
 * Sketching out all of the things we've talked about in class so far
+
+2:00–2:40
+* intro to figma
 
 
 ## FOR NEXT TUESDAY
