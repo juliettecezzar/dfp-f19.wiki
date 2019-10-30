@@ -15,10 +15,8 @@ https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39
 ## IN CLASS
 * looking at booklets, talking about medium, talking about content
 
-* Discussion: what is an idea?
-![what is an idea?](https://drive.google.com/drive/folders/1ICZwa4zdWpF-sDML-WSaoRv1BsLQdjBF)
+* Discussion: [what is an idea?](https://drive.google.com/drive/folders/1ICZwa4zdWpF-sDML-WSaoRv1BsLQdjBF)
 
-* Sketching out all of the things we've talked about in class so far
-![What we've talked about so far](https://drive.google.com/open?id=13p7h2DJ7kEk4ieh_jlTx1RA9w_lGeRFD)
+* Sketching out [all of the things we've talked about in class so far](https://drive.google.com/open?id=13p7h2DJ7kEk4ieh_jlTx1RA9w_lGeRFD)
 
 * intro to figma
