@@ -7,7 +7,7 @@
 
 ### Do tutorials 1, 4, 5, 6, 9, and 15 in [Figma: The Basics](https://www.youtube.com/watch?v=5i-ebNTjad8&list=PLXDU_eVOJTx6zk5MDarIs0asNoZqlRG23&index=2&t=0s), and the first five [Prototyping and Collaboration](https://www.youtube.com/playlist?list=PLXDU_eVOJTx7aqRW3Skp1aRT9ktC3ctqA) tutorials.
 
-### Make a digital version of your booklet. Think about what you can translate to the screen: fonts, colors, layout, and how much of it should be the same. The text must be live text (no images of text or PDFs). Go to "present" (play button) and cut and paste that link to your tumblr blog.
+### Make a digital version of your book of essays. You can post just the first two paragraphs of each essay. Think about what you can translate to the screen: fonts, colors, layout, and how much of it should be the same. The text must be live text (no images of text or screenshots). Once you have it set up, go to "present" (play button) and cut and paste that link to your tumblr blog.
 
 ### Write out ten ideas for your project in your blog. The format should hit all four areas, written out as in the following example:
 
