@@ -9,6 +9,13 @@
 
 * Make a digital version of your booklet. Think about what you can translate to the screen: fonts, colors, layout, and how much of it should be the same. The text must be live text (no images of text or PDFs). You can make a new tumblr site using a tumblr theme that is easy to alter or try another platform of your choosing if you want to learn something new.
 
+* Write out ten ideas for your project in your blog. The format should hit all four areas, written out as in the following example:
+
+Content: Photos of dogs, scratch-and-taste stickers
+Medium/format: 12in x 12in book
+Question: What if books weren't just for the human species?
+Audience: Dogs and their humans
+
 * Read this, from me, about critique:
 https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5
 
