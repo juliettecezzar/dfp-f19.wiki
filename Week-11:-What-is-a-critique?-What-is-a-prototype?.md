@@ -1,6 +1,3 @@
-12:10-12:20
-* Introduction
-
 ## FOR NEXT TUESDAY
 * Think through and write a paragraph or two about your ideas on your blog. What resonates for you? What resonated with others? 
 * Look through the [p-DPA archive](http://p-dpa.net/) and select a project that you find interesting. Post it to your blog with thoughts on why.
