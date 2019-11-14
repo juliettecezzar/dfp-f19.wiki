@@ -8,6 +8,7 @@
 * Introduction: review of critique, validation, prototype, iteration
 * Critiquing prototypes 
 * [Importing a folder of images into an indesign doc, one per page](https://indesignsecrets.com/import-folder-full-pictures-page.php) [Also here as a video.](https://www.youtube.com/watch?v=AfDojdhILig) 
+* [Best prototyping tools for 2019](https://medium.com/@denisz.design/the-9-best-go-to-prototyping-tools-for-designers-in-2019-296b341a51a2)
 
 > "Bowie is why I tell my writing students that there is no "voice" to find, no voice that belongs to the true you, because there is no true you, only ever versions of yourself you have learned to perform, and the voice of the character you play on the page is up to you. The question is not who you are but what connects, how much courage you have, how much guile, what you can manage to get away with." —Will Wilkinson
 
