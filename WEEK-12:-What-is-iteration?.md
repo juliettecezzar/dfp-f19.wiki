@@ -1,16 +1,16 @@
-12:10-12:20
-* Introduction: review of critique, validation, prototype, iteration
-
-12:20–1:15
-* Critiquing prototypes part 1
-
-1:15–1:30
-* break
-
-1:30–2:40
-* Critiquing prototypes part 2
-
 ## FOR NEXT TUESDAY
 * Take one critical aspect/snapshot of your project and make 12 variations on that snapshot. By "critical" I mean it's something central to the structure, and preferably something repeated, not the first thing someone sees. So, if it was a cookbook, I would make variations on a recipe page (not the cover, not the table of contents, etc.). Focus only on this one part. What is the right expression in terms of scale, color, value, form? What is the appropriate typography? How should that typography interact with other elements, if there are any?
+
+* Make a prototype of your project.
+
+## IN CLASS
+
+* Introduction: review of critique, validation, prototype, iteration
+* Critiquing prototypes 
+* [Importing a folder of images into an indesign doc, one per page](https://indesignsecrets.com/import-folder-full-pictures-page.php) [Also here as a video.](https://www.youtube.com/watch?v=AfDojdhILig) 
+
+> "Bowie is why I tell my writing students that there is no "voice" to find, no voice that belongs to the true you, because there is no true you, only ever versions of yourself you have learned to perform, and the voice of the character you play on the page is up to you. The question is not who you are but what connects, how much courage you have, how much guile, what you can manage to get away with." —Will Wilkinson
+
+
 
  
