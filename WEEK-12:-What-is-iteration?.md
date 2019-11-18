@@ -1,5 +1,5 @@
 ## FOR NEXT TUESDAY
-* Take one critical aspect/snapshot of your project and make 12 variations on that snapshot. By "critical" I mean it's something central to the structure, and preferably something repeated, not the first thing someone sees. So, if it was a cookbook, I would make variations on a recipe page (not the cover, not the table of contents, etc.). Focus only on this one part. What is the right expression in terms of scale, color, value, form? What is the appropriate typography? How should that typography interact with other elements, if there are any?
+* Take one critical aspect/snapshot of your project and make 6-12 variations on that snapshot. By "critical" I mean it's something central to the structure, and preferably something repeated, not the first thing someone sees. So, if it was a cookbook, I would make variations on a recipe page (not the cover, not the table of contents, etc.). Focus only on this one part. What is the right expression in terms of scale, color, value, form? What is the appropriate typography? How should that typography interact with other elements, if there are any?
 
 * Make a prototype of your project.
 
