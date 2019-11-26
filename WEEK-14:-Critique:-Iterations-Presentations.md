@@ -10,5 +10,5 @@
 * break
 
 1:45–2:40
-*Presentations part 2
+* Presentations part 2
 
