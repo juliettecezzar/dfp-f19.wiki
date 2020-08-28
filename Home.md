@@ -1,3 +1,3 @@
 Welcome to the dfp-f19 wiki! This is where you will find all of the class notes and submission guidelines.
 
-![](https://www.dropbox.com/s/vk4qtkie35o03t4/hejduk-publishing.png?dl=0)
+![](https://drive.google.com/file/d/1SPDysKSlehfcMLa9z72j5jmvDME7OFsJ/view?usp=sharing)
