@@ -1,4 +1,5 @@
-## FOR NEXT TUESDAY
+_for November 17_
+<!---
 * Think through and write a paragraph or two about your ideas on your blog. What resonates for you? What resonated with others? 
 * Look through the [p-DPA archive](http://p-dpa.net/) and select a project that you find interesting. Post it to your blog with thoughts on why.
 
@@ -10,3 +11,4 @@
 * What is [validation](https://docs.google.com/document/d/1XHXjzzrqkLZWMgLdlBWTYsXidDiJ2gVlRcH9FOp_TBc/edit)? What is a prototype? What is a critique? 
 * In groups, discussion & validation
 * Share back, next steps
+-->
