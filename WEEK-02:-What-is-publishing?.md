@@ -1,6 +1,6 @@
-<!---
-For Tuesday, September 10:
 
+_For Tuesday, September 10_
+<!---
 1. Find five publications that serve a similar audience, as close to each other as possible – and document them. They can be all print, all print, or all print+ digital, just don’t mix and match (comparing digital-only to print-only for example). I would recommend taking pictures using [Scanner Pro](https://readdle.com/scannerpro) and take screenshots using a [chrome plugin](https://chrome.google.com/webstore/detail/full-page-screen-capture/fdpohaocaechififmbbbbbknoalclacl?hl=en).
 
 2. Think about what makes them different from each other. What’s the difference between logos? Layout? Space around things? Type choices? Content choices? Color choices? Think about what signals it as being for that particular audience or purpose. 
