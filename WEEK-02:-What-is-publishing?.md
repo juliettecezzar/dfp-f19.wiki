@@ -1,3 +1,4 @@
+<!---
 For Tuesday, September 10:
 
 1. Find five publications that serve a similar audience, as close to each other as possible – and document them. They can be all print, all print, or all print+ digital, just don’t mix and match (comparing digital-only to print-only for example). I would recommend taking pictures using [Scanner Pro](https://readdle.com/scannerpro) and take screenshots using a [chrome plugin](https://chrome.google.com/webstore/detail/full-page-screen-capture/fdpohaocaechififmbbbbbknoalclacl?hl=en).
@@ -56,5 +57,5 @@ Another layout could be:
 * Illustrator is for drawing vectors. Vectors record the location of points and describe the curves of lines between them. You can make a vector as large as you want since it’s all relative (not made of boxes). While Illustrator can do other things, it’s really only good for drawing and defining vectors.
 * InDesign is for laying out images and text. It can be used for single-page documents or multiple-page documents. It moves fast and it’s precise because it doesn’t save the images, it just references them. It’s also the only professional tool for type and print production, in part because it’s very strong when it comes to setting and using styles.
 
-
+--->
 
