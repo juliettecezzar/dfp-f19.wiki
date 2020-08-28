@@ -1,4 +1,4 @@
-## FOR NEXT WEEK
+_for December 1_
 
 * Write a 150-250 word summary of your project that explains "What, So What, Now What" on your blog. The audience is other people who are interested in the intersection of publishing and design, and not anyone else. Following from this, the "So what" and "Now what" should be about publishing, design, or both. It may help to focus on some of the key areas we have been talking about: content sourcing, authorship, filtering, presentation, audience, big tech, aesthetic sorting, algorithms, distribution. This statement **should not** be a product pitch or marketing for a general audience.    
 
@@ -19,3 +19,4 @@
 
 Links to first iterations:
 https://docs.google.com/document/d/1r81Y8ymOxYvmdo6FIdBu0xRsObAAJhh2IKr6rwDdyww/edit
+-->
