@@ -1,5 +1,5 @@
-## For next week
-
+_For October 6_
+<!---
 1. After you are done with your interior, link it to your Blurb book under File > Blurb Book Creator, and then create a cover template. Design a cover for your book.  You may use an image on the cover, but it has to be at high enough resolution that you can’t see the pixels when it is printed. You don’t have to use an image on the cover.
 
 2. Finish reading [Detail in Typography](https://www.dropbox.com/s/x5l9l4g0jmjbsmo/hochuli_detail_in_typography.pdf?dl=0) by Jost Hochuli. 
@@ -17,3 +17,4 @@
 7. Read [what the Verge has to say about fake news and aesthetics](https://www.theverge.com/2016/12/6/13850230/fake-news-sites-google-search-facebook-instant-articles).
 
 8. Post a paragraph on your blog about what we read online and off and why you think it matters what it looks like (or not).
+-->
