@@ -1,4 +1,5 @@
-## FOR NEXT TUESDAY
+_for October 27_
+<!---
 
 * Re-read Jost Hochuli's [Detail in Typography](https://www.dropbox.com/s/x5l9l4g0jmjbsmo/hochuli_detail_in_typography.pdf?dl=0).
 
@@ -26,5 +27,5 @@
 
 1:30–2:40
 * Looking at printouts. Asking: what is the relationship between the formal decisions and the content? How are you framing the content for your reader? Why does it matter?
-
+-->
 
