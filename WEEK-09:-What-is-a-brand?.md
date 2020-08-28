@@ -1,4 +1,5 @@
-** FOR NEXT TUESDAY **REVISED ASSIGNMENT**
+_for November 3_
+<!---
 * Print a saddle-stitched booklet in the 10th floor design lab in 2 w 13th street. This booklet should contain your favorite essay from the volume. It can be anywhere from 16–32 pages, and should be no larger than 8in x 10in when folded and stapled. The front cover should display the title of the essay and the name of the author. Put your name small on the back.
 
 The purpose of the exercise is for you to:
@@ -22,3 +23,4 @@ But please do hang on to your content: the next exercise will be making a digita
 * What is the difference between branding and design?
 * Brand guidelines. [Atlassian design system](https://www.atlassian.design/).[Lonely Planet style guide](https://rizzo.lonelyplanet.com/styleguide/design-elements/colours). Lots of resources [here](https://venngage.com/blog/brand-guidelines-templates/).
 * Printing booklets in the 10th floor design lab.
+-->
