@@ -1,5 +1,6 @@
 
-## FOR NEXT TUESDAY
+_for November 10_
+<!---
 
 ### Establish a new [Figma](https://www.figma.com/) account.
 
@@ -27,3 +28,4 @@ https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39
 * Sketching out [all of the things we've talked about in class so far](https://drive.google.com/open?id=13p7h2DJ7kEk4ieh_jlTx1RA9w_lGeRFD)
 
 * intro to figma
+--->
