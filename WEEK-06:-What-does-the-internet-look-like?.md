@@ -1,5 +1,5 @@
 _for October 13_
-<!---
+
 * Finish your Coupland book and send it off to print. Post 1) a link to a PDF of your interior and 2) a link to a PDF of your cover on your blog.
 * Choose 5-6 essays (not by you) that are related to something you’re working on right now, or in the recent past. Each should be at least 5000 words, and they can either have images or not. If they have images, copy over the caption information as well. Copy and paste their contents into a new google docs text file. You’re going to give these five texts a physical and digital form. For now, focus on the selection: what is their relationship to each other? Are they from different times, different geographical places? What is the relationship between the authors? **Post a link to the text file on your blog, along with a paragraph about the choice of essays and their relationship to one another**.
 
