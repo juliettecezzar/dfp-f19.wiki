@@ -1,5 +1,5 @@
 _for October 27_
-<!---
+
 
 * Re-read Jost Hochuli's [Detail in Typography](https://www.dropbox.com/s/x5l9l4g0jmjbsmo/hochuli_detail_in_typography.pdf?dl=0).
 
