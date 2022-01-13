@@ -1,5 +1,5 @@
 _For Tuesday, September 29_
-<!---
+
 1. 
 
 Finish laying out the Coupland text, using all of the typographic rules we discussed (and that are below). It should be all black and white, no images, no color. Focus on the relationships between the type elements and the edges of the pages. You may remove the page numbers. Export and post a PDF to your blog. Print out one spread in black and white (at 100% scale) and bring it to class. I showed you in the first class where you can print: all lab facilities and their hours are posted at [resources.parsons.edu](http://resources.parsons.edu/labs-shops-studios/).
