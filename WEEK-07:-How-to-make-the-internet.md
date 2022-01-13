@@ -1,5 +1,5 @@
 _for October 20_
-<!---
+
 
 ### Reading
 * Read this essay on predictive text: [The Next Word by John Seabrook](https://www.newyorker.com/magazine/2019/10/14/can-a-machine-learn-to-write-for-the-new-yorker?).
